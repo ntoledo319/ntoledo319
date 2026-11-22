@@ -1,8 +1,8 @@
 # Nicholas Toledo
 
-Founder, [Toledo Technologies LLC](https://toledotechnologies.com) — a remote
-software studio in Fairfield County, CT. I build CLIs and automation for
-infrastructure deadlines, web performance, and reviewable compliance evidence.
+Founder, [Toledo Technologies LLC](https://toledotechnologies.com) — a one-person
+software studio in Fairfield County, CT. When a platform or a regulator sets the
+date, I ship the fix.
 
 ## Current work
 
@@ -36,21 +36,33 @@ bounded software evidence for qualified human review.
 - [eolkits.com](https://eolkits.com) — deadline status, an AWS deprecation
   calendar feed, and a migration-audit path.
 
-## Free tools
+## Free checks
 
-- [WordPress cost calculator](https://ntoledo319.github.io/wordpress-cost-calculator/)
-  — model yearly WordPress cost and when an exit pays for itself.
-- [Website speed test](https://toledotechnologies.com/tools/speed-test) —
-  transparent PageSpeed launcher and measurement guide, with no email gate.
-- [Hydra Worker](https://github.com/ntoledo319/hydra-worker) — developer utility
-  endpoints on the global edge.
+No account needed.
+
+- [EOLkits scanner](https://eolkits.com/scan/) — drop a SAM, CDK, Terraform or
+  Serverless file to find dead Lambda runtimes. Nothing is uploaded.
+- [CRA lockfile check](https://cra.toledotechnologies.com/check/) — paste a
+  lockfile or SBOM to check it against known-exploited vulnerabilities, in the
+  browser.
+- [podfreeze](https://ntoledo319.github.io/podfreeze/) — what the 2 Dec 2026
+  CocoaPods trunk freeze means for your Podfile.lock.
+
+More products I built and still run: [toledotechnologies.com/work](https://toledotechnologies.com/work/).
 
 ## Services
 
-Custom websites, WordPress exits
-([SiteLift](https://sitelift.toledotechnologies.com)), web apps, native mobile,
-and governed AI automation — [the full catalog](https://toledotechnologies.com/services).
-Nonprofits get [hard-floor pricing](https://toledotechnologies.com/nonprofit).
+Fixed-scope projects from $5,000, for work with a date on it:
+
+- [End-of-Life Migration Sprint](https://toledotechnologies.com/end-of-life-migration/)
+  — Lambda runtimes, Amazon Linux 2, CocoaPods.
+- [CRA Readiness Build](https://toledotechnologies.com/cra-readiness/) — SBOM,
+  known-exploited watch and a 24-hour runbook in your CI.
+- [Prototype to Product](https://toledotechnologies.com/prototype-to-product/)
+  — rebuild a prototype into a tested product you own.
+
+[Kits and reports](https://toledotechnologies.com/kits-and-reports/) you run
+yourself. Prices and terms: [toledotechnologies.com/pricing](https://toledotechnologies.com/pricing/).
 
 ## Contact
 
