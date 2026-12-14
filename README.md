@@ -6,6 +6,22 @@ date, I ship the fix.
 
 ## Current work
 
+### EU CRA & Product Liability
+
+**CRA Article 14 reporting has applied since September 11, 2026. The revised EU Product Liability Directive (2024/2853) applies after December 9, 2026.**
+
+- [**cra-watch**](https://github.com/ntoledo319/cra-watch) & [**free browser check**](https://cra.toledotechnologies.com/check/)
+  — MIT CLI, GitHub Action, and client-side check that intersect lockfiles or
+  CycloneDX/SPDX SBOMs with OSV.dev and CISA KEV as a first screen for Article 14
+  active exploitation.
+- [**pld-watch**](https://github.com/ntoledo319/pld-watch) — MIT CLI checking
+  declared runtimes and frameworks against `endoflife.date` for upstream
+  end-of-life exposure.
+- [**CRA 24-Hour Reporting Kit**](https://cra.toledotechnologies.com/) &
+  [**EU PLD Kit**](https://cra.toledotechnologies.com/pld/) — decision trees,
+  worked UTC reporting clocks, fill-in report templates, evidence logs, and a
+  tabletop dry-run. Engineering and process tooling, not legal advice.
+
 ### Tessera
 
 [Tessera](https://qi.toledotechnologies.com/pci-4-compliance-scanner) turns a
