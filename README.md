@@ -8,19 +8,23 @@ date, I ship the fix.
 
 ### EU CRA & Product Liability
 
-**CRA Article 14 reporting has applied since September 11, 2026. The revised EU Product Liability Directive (2024/2853) applies after December 9, 2026.**
+**CRA Article 14 reporting has applied since September 11, 2026. The revised EU Product Liability Directive (2024/2853) is in effect as of December 2026.**
 
-- [**cra-watch**](https://github.com/ntoledo319/cra-watch) & [**free browser check**](https://cra.toledotechnologies.com/check/)
-  — MIT CLI, GitHub Action, and client-side check that intersect lockfiles or
-  CycloneDX/SPDX SBOMs with OSV.dev and CISA KEV as a first screen for Article 14
-  active exploitation.
-- [**pld-watch**](https://github.com/ntoledo319/pld-watch) — MIT CLI checking
+- [**cra-watch (`v1.1.0`)**](https://github.com/ntoledo319/cra-watch) & [**free browser check**](https://cra.toledotechnologies.com/check/)
+  — MIT CLI, GitHub Action, and client-side check intersecting lockfiles or
+  CycloneDX/SPDX SBOMs with OSV.dev and CISA KEV for Article 14 active-exploitation triage.
+- [**pld-watch (`v1.0.1`)**](https://github.com/ntoledo319/pld-watch) — MIT CLI checking
   declared runtimes and frameworks against `endoflife.date` for upstream
   end-of-life exposure.
-- [**CRA 24-Hour Reporting Kit**](https://cra.toledotechnologies.com/) &
-  [**EU PLD Kit**](https://cra.toledotechnologies.com/pld/) — decision trees,
-  worked UTC reporting clocks, fill-in report templates, evidence logs, and a
-  tabletop dry-run. Engineering and process tooling, not legal advice.
+- **Self-serve process packs** ([free synthetic evidence-log sample](https://cra.toledotechnologies.com/samples/cra-evidence-sample.html)):
+  [**Vulnerability Handling Starter Pack ($29)**](https://cra.toledotechnologies.com/#buy-sp) ·
+  [**CRA 24-Hour Reporting Kit ($149)**](https://cra.toledotechnologies.com/#buy-cra) ·
+  [**EU PLD Software Kit ($149)**](https://cra.toledotechnologies.com/pld/#buy-pld).
+  Engineering and process tooling, not legal advice.
+- **Engineering guides (Dec 2026):**
+  [ENISA SRP two final-report clocks](https://dev.to/nicholas_toledo_5a6f9e576/cra-article-14-on-enisas-single-reporting-platform-the-two-final-report-clocks-teams-get-backwards-599m) ·
+  [BSI TR-03183-2 v2.1.0 vs. CRA SBOMs](https://dev.to/nicholas_toledo_5a6f9e576/bsi-tr-03183-2-v210-vs-the-eu-cyber-resilience-act-why-vanilla-syfttrivy-sboms-fail-and-whats-2obd) ·
+  [EU PLD software strict liability](https://dev.to/nicholas_toledo_5a6f9e576/the-eu-product-liability-directive-20242853-took-effect-december-9-2026-what-strict-software-28n5)
 
 ### Tessera
 
