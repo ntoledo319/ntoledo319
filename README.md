@@ -67,6 +67,8 @@ No account needed.
   browser.
 - [podfreeze](https://ntoledo319.github.io/podfreeze/) — what the 2 Dec 2026
   CocoaPods trunk freeze means for your Podfile.lock.
+- [Cash runway & scope-creep calculators](https://shop.toledotechnologies.com/calculator.html?src=gh-profile) — in-browser and [free Excel cash runway model](https://toledotechnologies.gumroad.com/l/wdllnkk?utm_source=github&utm_medium=profile&utm_campaign=founder_tools) plus a [change-order fee calculator](https://shop.toledotechnologies.com/scope-creep-calculator.html?src=gh-profile) for one-person studios. Nothing leaves your machine.
+- [solo-automation-toolkit](https://github.com/ntoledo319/solo-automation-toolkit) — MIT stdlib-only Python CLIs for SHA-256 backups and CSV summary reports ([full 5-tool edition & Founder's Bundle on Gumroad](https://toledotechnologies.gumroad.com/l/gbnvqd?utm_source=github&utm_medium=profile&utm_campaign=founder_tools)).
 
 More products I built and still run: [toledotechnologies.com/work](https://toledotechnologies.com/work/).
 
